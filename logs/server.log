@@ -1,0 +1,2667 @@
+[2025-09-04 12:04:06,450] INFO in app: Database initialized successfully
+[2025-09-04 12:04:06,450] INFO in app: Database initialized successfully
+[2025-09-04 12:04:06,467] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:04:06,467] INFO in app: BMSIT Banking System started successfully
+
+    ╔══════════════════════════════════════════════════════════════╗
+    ║                BMSIT Teacher Salary Banking System            ║
+    ║                     Starting Development Server              ║
+    ╠══════════════════════════════════════════════════════════════╣
+    ║  🏠 Host:     127.0.0.1                                       ║
+    ║  🔌 Port:     3000                                            ║
+    ║  🐛 Debug:    1                                               ║
+    ║  📊 Database: SQLite3 (Encrypted)                           ║
+    ║  🔐 Security: AES-256-CBC Encryption                        ║
+    ║  📚 Docs:     http://127.0.0.1:3000/docs                      ║
+    ║  🏥 Health:   http://127.0.0.1:3000/health                    ║
+    ╚══════════════════════════════════════════════════════════════╝
+    
+    🚀 Server starting...
+    
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:3000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+[2025-09-04 12:04:06,659] INFO in app: Database initialized successfully
+[2025-09-04 12:04:06,659] INFO in app: Database initialized successfully
+[2025-09-04 12:04:06,674] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:04:06,674] INFO in app: BMSIT Banking System started successfully
+ * Debugger is active!
+ * Debugger PIN: 607-952-619
+127.0.0.1 - - [04/Sep/2025 12:04:26] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:04:26] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:04:26] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:04:26] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:04:26] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:04:26] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:04:26] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:04:26] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:04:26] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:04:31] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:04:31] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:04:31] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:04:31] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:04:31] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:04:31] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:04:31] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:04:31] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:04:31] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:04:39] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:04:51] "POST /api/auth/login HTTP/1.1" 200 -
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: 'utf-8' codec can't decode byte 0xe9 in position 2: invalid continuation byte
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+127.0.0.1 - - [04/Sep/2025 12:04:53] "GET /api/teachers/ HTTP/1.1" 200 -
+Invalid token: Not enough segments
+127.0.0.1 - - [04/Sep/2025 12:05:13] "[31m[1mGET /api/admin/dashboard HTTP/1.1[0m" 401 -
+127.0.0.1 - - [04/Sep/2025 12:05:23] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:05:23] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:06:21] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:06:21] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:06:21] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:06:21] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:06:21] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:06:21] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:06:21] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:06:21] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:06:23] "GET /admin/teachers/new HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:06:23] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:06:23] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:06:23] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:06:23] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:06:57] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:06:57] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:18] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:18] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:18] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:18] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:18] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:18] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:18] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:18] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:26] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:26] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:26] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:26] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:26] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:26] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:26] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:26] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:27] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:28] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:28] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:28] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:28] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:28] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:28] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:28] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:28] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:28] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:37] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:38] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:39] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:39] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:39] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:39] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:39] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:39] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:39] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:39] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:40] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:40] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:40] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:40] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:07:40] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:40] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:40] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:07:40] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:08:45] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:08:45] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:08:45] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:08:45] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:08:45] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:08:45] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:08:45] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:08:45] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:08:45] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:08:45] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:08:45] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:08:45] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:08:45] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:08:45] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:08:45] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:08:45] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:08:46] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:08:46] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:08:46] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:08:46] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:08:46] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:08:46] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:08:46] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:08:46] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:09:07] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:09:10] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:09:28] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:09:28] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:09:28] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:09:28] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:09:28] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:09:28] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:09:28] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:09:28] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:09:31] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:09:33] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:09:39] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:09:40] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:09:40] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:09:40] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:09:40] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:09:40] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:09:40] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:09:40] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:09:40] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:09:45] "POST /api/admin/backup HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:28] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:28] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:28] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:28] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:28] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:28] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:28] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:28] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:29] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:29] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:29] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:29] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:29] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:29] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:29] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:29] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:29] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:29] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:29] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:29] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:29] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:29] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:29] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:29] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:30] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:50] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:50] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:50] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:50] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:50] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:50] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:50] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:50] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:51] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:51] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:51] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:51] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:51] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:51] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:51] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:51] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:59] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:59] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:59] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:59] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:12:59] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:59] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:59] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:12:59] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:00] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:01] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:01] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:01] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:01] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:01] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:01] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:01] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:01] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:09] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:09] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:09] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:09] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:09] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:09] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:09] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:09] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:16] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:16] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:16] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:16] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:16] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:16] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:16] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:16] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:16] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:16] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:16] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:16] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:16] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:16] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:16] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:16] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:17] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:17] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:17] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:17] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:17] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:17] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:17] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:17] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:28] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:28] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:28] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:28] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:28] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:28] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:28] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:28] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:30] "[31m[1mGET /api/auth/login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [04/Sep/2025 12:13:41] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:41] "[33mGET /static/images/security-shield.svg HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:13:41] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:41] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:41] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:41] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:43] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:13:43] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:43] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:43] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:13:43] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:06] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:06] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:08] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:08] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:08] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:08] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:08] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:08] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:08] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:08] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:51] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:52] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:53] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:53] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:53] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:53] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:53] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:53] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:53] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:53] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:53] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:53] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:53] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:53] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:53] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:53] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:53] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:57] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:57] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:57] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:57] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:57] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:57] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:57] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:57] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:58] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:58] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:58] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:58] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:58] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:58] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:58] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:58] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:58] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:58] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:58] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:58] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:14:58] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:58] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:58] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:14:58] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:15:06] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:15:06] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:15:06] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:15:06] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:15:06] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:15:06] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:15:06] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:15:06] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:15:20] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:15:20] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:15:20] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:15:20] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:15:20] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:15:20] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:15:20] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:44] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:44] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:44] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:44] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:44] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:44] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:44] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:44] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:45] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:46] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:47] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:48] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:16:49] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:17:21] "GET /admin/reports HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:17:21] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:17:21] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:17:21] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:17:21] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:17:21] "GET /api/admin/reports/recent HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:17:23] "POST /api/admin/reports/teachers_list HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:17:24] "GET /api/admin/reports/recent HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:17:41] "POST /api/admin/reports/department_wise HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:17:42] "GET /api/admin/reports/recent HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:17:55] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:17:55] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:22] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:22] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:18:22] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:18:22] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:18:22] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:22] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:22] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:22] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:24] "GET /admin/teachers/new HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:24] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:18:24] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:18:24] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:18:24] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:28] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:28] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:18:28] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:18:28] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:18:28] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:28] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:28] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:32] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:32] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:18:32] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:18:32] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:18:32] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:32] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:32] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:40] "POST /api/admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:40] "GET /api/admin/salary/process/proc_1756968520/status HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:40] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:55] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:55] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:18:55] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:18:55] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:18:55] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:55] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:18:55] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:20:19] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:20:19] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:20:19] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:20:19] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:20:19] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:20:19] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:20:19] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:20:19] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:20:20] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:20:20] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:20:20] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:20:20] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:20:20] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:20:20] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:20:20] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:20:20] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:21:03] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:21:03] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:21:03] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:21:03] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:21:03] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:21:03] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:21:03] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:21:03] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:22:59] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:23:00] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:23:00] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:23:00] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:23:00] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:23:00] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:23:00] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:23:00] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:23:12] "[31m[1mGET /api/auth/login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [04/Sep/2025 12:23:55] "GET /admin/reports HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:23:55] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:23:55] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:23:55] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:23:55] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:23:55] "GET /api/admin/reports/recent HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:25:01] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:25:01] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:25:01] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:25:01] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:25:01] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:25:01] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:25:01] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:25:01] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:25:26] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:25:26] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:27:26] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:27:26] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:27:26] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:27:26] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:27:26] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:27:26] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:27:26] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:27:26] "GET /api/admin/health HTTP/1.1" 200 -
+ * Detected change in '/Users/aryanraj/Documents/navtest/modules/admin/routes.py', reloading
+
+    ╔══════════════════════════════════════════════════════════════╗
+    ║                BMSIT Teacher Salary Banking System            ║
+    ║                     Starting Development Server              ║
+    ╠══════════════════════════════════════════════════════════════╣
+    ║  🏠 Host:     127.0.0.1                                       ║
+    ║  🔌 Port:     3000                                            ║
+    ║  🐛 Debug:    1                                               ║
+    ║  📊 Database: SQLite3 (Encrypted)                           ║
+    ║  🔐 Security: AES-256-CBC Encryption                        ║
+    ║  📚 Docs:     http://127.0.0.1:3000/docs                      ║
+    ║  🏥 Health:   http://127.0.0.1:3000/health                    ║
+    ╚══════════════════════════════════════════════════════════════╝
+    
+    🚀 Server starting...
+    
+ * Restarting with stat
+[2025-09-04 12:27:58,107] INFO in app: Database initialized successfully
+[2025-09-04 12:27:58,107] INFO in app: Database initialized successfully
+[2025-09-04 12:27:58,123] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:27:58,123] INFO in app: BMSIT Banking System started successfully
+ * Debugger is active!
+ * Debugger PIN: 607-952-619
+127.0.0.1 - - [04/Sep/2025 12:28:32] "GET /admin/teachers/new HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:32] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:28:32] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:28:32] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:28:32] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:34] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:34] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:34] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:34] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:36] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:36] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:28:36] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:28:36] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:28:36] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:36] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:36] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:47] "POST /api/admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:47] "GET /api/admin/salary/process/proc_1756969127/status HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:47] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:56] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:56] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:28:56] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:28:56] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:28:56] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:56] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:56] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:58] "GET /admin/banking/pending HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:28:58] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:28:58] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:28:58] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:28:58] "POST /api/auth/validate HTTP/1.1" 200 -
+Database connection error: no such column: bd.is_active
+Get pending banking error: no such column: bd.is_active
+127.0.0.1 - - [04/Sep/2025 12:28:58] "[35m[1mGET /api/admin/banking/pending HTTP/1.1[0m" 500 -
+ * Detected change in '/Users/aryanraj/Documents/navtest/modules/admin/routes.py', reloading
+
+    ╔══════════════════════════════════════════════════════════════╗
+    ║                BMSIT Teacher Salary Banking System            ║
+    ║                     Starting Development Server              ║
+    ╠══════════════════════════════════════════════════════════════╣
+    ║  🏠 Host:     127.0.0.1                                       ║
+    ║  🔌 Port:     3000                                            ║
+    ║  🐛 Debug:    1                                               ║
+    ║  📊 Database: SQLite3 (Encrypted)                           ║
+    ║  🔐 Security: AES-256-CBC Encryption                        ║
+    ║  📚 Docs:     http://127.0.0.1:3000/docs                      ║
+    ║  🏥 Health:   http://127.0.0.1:3000/health                    ║
+    ╚══════════════════════════════════════════════════════════════╝
+    
+    🚀 Server starting...
+    
+ * Restarting with stat
+[2025-09-04 12:29:02,953] INFO in app: Database initialized successfully
+[2025-09-04 12:29:02,953] INFO in app: Database initialized successfully
+[2025-09-04 12:29:02,968] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:29:02,968] INFO in app: BMSIT Banking System started successfully
+ * Debugger is active!
+ * Debugger PIN: 607-952-619
+127.0.0.1 - - [04/Sep/2025 12:29:06] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:29:06] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+ * Detected change in '/Users/aryanraj/Documents/navtest/modules/admin/routes.py', reloading
+
+    ╔══════════════════════════════════════════════════════════════╗
+    ║                BMSIT Teacher Salary Banking System            ║
+    ║                     Starting Development Server              ║
+    ╠══════════════════════════════════════════════════════════════╣
+    ║  🏠 Host:     127.0.0.1                                       ║
+    ║  🔌 Port:     3000                                            ║
+    ║  🐛 Debug:    1                                               ║
+    ║  📊 Database: SQLite3 (Encrypted)                           ║
+    ║  🔐 Security: AES-256-CBC Encryption                        ║
+    ║  📚 Docs:     http://127.0.0.1:3000/docs                      ║
+    ║  🏥 Health:   http://127.0.0.1:3000/health                    ║
+    ╚══════════════════════════════════════════════════════════════╝
+    
+    🚀 Server starting...
+    
+ * Restarting with stat
+[2025-09-04 12:29:20,484] INFO in app: Database initialized successfully
+[2025-09-04 12:29:20,484] INFO in app: Database initialized successfully
+[2025-09-04 12:29:20,501] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:29:20,501] INFO in app: BMSIT Banking System started successfully
+ * Debugger is active!
+ * Debugger PIN: 607-952-619
+127.0.0.1 - - [04/Sep/2025 12:29:52] "GET /admin/banking/pending HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:29:53] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:29:53] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:29:53] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:29:53] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:29:53] "POST /api/auth/validate HTTP/1.1" 200 -
+Database connection error: no such column: bd.is_active
+Get pending banking error: no such column: bd.is_active
+127.0.0.1 - - [04/Sep/2025 12:29:53] "[35m[1mGET /api/admin/banking/pending HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:29:56] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:29:57] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:29:57] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:29:57] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:29:57] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:30:01] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:30:02] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:30:02] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:30:02] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:30:02] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:30:02] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:30:02] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:30:02] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+Database connection error: no such column: ss.is_active
+Start salary process error: no such column: ss.is_active
+127.0.0.1 - - [04/Sep/2025 12:30:11] "[35m[1mPOST /api/admin/salary/process HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:30:17] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:30:17] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+ * Detected change in '/Users/aryanraj/Documents/navtest/modules/admin/routes.py', reloading
+
+    ╔══════════════════════════════════════════════════════════════╗
+    ║                BMSIT Teacher Salary Banking System            ║
+    ║                     Starting Development Server              ║
+    ╠══════════════════════════════════════════════════════════════╣
+    ║  🏠 Host:     127.0.0.1                                       ║
+    ║  🔌 Port:     3000                                            ║
+    ║  🐛 Debug:    1                                               ║
+    ║  📊 Database: SQLite3 (Encrypted)                           ║
+    ║  🔐 Security: AES-256-CBC Encryption                        ║
+    ║  📚 Docs:     http://127.0.0.1:3000/docs                      ║
+    ║  🏥 Health:   http://127.0.0.1:3000/health                    ║
+    ╚══════════════════════════════════════════════════════════════╝
+    
+    🚀 Server starting...
+    
+ * Restarting with stat
+[2025-09-04 12:30:20,347] INFO in app: Database initialized successfully
+[2025-09-04 12:30:20,347] INFO in app: Database initialized successfully
+[2025-09-04 12:30:20,364] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:30:20,364] INFO in app: BMSIT Banking System started successfully
+ * Debugger is active!
+ * Debugger PIN: 607-952-619
+127.0.0.1 - - [04/Sep/2025 12:30:32] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:30:32] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:30:32] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:30:32] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:30:32] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:30:33] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:30:33] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+Database connection error: no such column: ss.is_active
+Start salary process error: no such column: ss.is_active
+127.0.0.1 - - [04/Sep/2025 12:30:36] "[35m[1mPOST /api/admin/salary/process HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:31:05] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:31:05] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:31:05] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:31:05] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:31:05] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:31:05] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:31:05] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:31:13] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:31:13] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:31:13] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:31:13] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:31:15] "GET /admin/reports HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:31:15] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:31:15] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:31:15] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:31:15] "POST /api/auth/validate HTTP/1.1" 200 -
+Database connection error: no such column: new_value
+Get recent reports error: no such column: new_value
+127.0.0.1 - - [04/Sep/2025 12:31:15] "[35m[1mGET /api/admin/reports/recent HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:31:18] "[35m[1mPOST /api/admin/reports/teachers_list HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:31:31] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:31:31] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+ * Detected change in '/Users/aryanraj/Documents/navtest/utils/reports.py', reloading
+
+    ╔══════════════════════════════════════════════════════════════╗
+    ║                BMSIT Teacher Salary Banking System            ║
+    ║                     Starting Development Server              ║
+    ╠══════════════════════════════════════════════════════════════╣
+    ║  🏠 Host:     127.0.0.1                                       ║
+    ║  🔌 Port:     3000                                            ║
+    ║  🐛 Debug:    1                                               ║
+    ║  📊 Database: SQLite3 (Encrypted)                           ║
+    ║  🔐 Security: AES-256-CBC Encryption                        ║
+    ║  📚 Docs:     http://127.0.0.1:3000/docs                      ║
+    ║  🏥 Health:   http://127.0.0.1:3000/health                    ║
+    ╚══════════════════════════════════════════════════════════════╝
+    
+    🚀 Server starting...
+    
+ * Restarting with stat
+[2025-09-04 12:31:54,509] INFO in app: Database initialized successfully
+[2025-09-04 12:31:54,509] INFO in app: Database initialized successfully
+[2025-09-04 12:31:54,536] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:31:54,536] INFO in app: BMSIT Banking System started successfully
+ * Debugger is active!
+ * Debugger PIN: 607-952-619
+127.0.0.1 - - [04/Sep/2025 12:32:26] "GET /admin/reports HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:32:27] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:32:27] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:32:27] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:32:27] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:32:27] "POST /api/auth/validate HTTP/1.1" 200 -
+Database connection error: no such column: new_value
+Get recent reports error: no such column: new_value
+127.0.0.1 - - [04/Sep/2025 12:32:27] "[35m[1mGET /api/admin/reports/recent HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:32:30] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:32:30] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:32:30] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:32:30] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:32:30] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:32:30] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:32:30] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:32:30] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:32:30] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:32:33] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:32:33] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:32:33] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:32:33] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:32:33] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:32:33] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:32:33] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:32:33] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:32:33] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:32:37] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:32:37] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:32:37] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:32:37] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:32:37] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:32:37] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:32:37] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:32:37] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+Database connection error: no such column: ss.is_active
+Start salary process error: no such column: ss.is_active
+127.0.0.1 - - [04/Sep/2025 12:32:45] "[35m[1mPOST /api/admin/salary/process HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:34:49] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:34:49] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:34:49] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:34:49] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:34:49] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:34:49] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:34:49] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:34:49] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+ * Detected change in '/Users/aryanraj/Documents/navtest/modules/admin/routes.py', reloading
+
+    ╔══════════════════════════════════════════════════════════════╗
+    ║                BMSIT Teacher Salary Banking System            ║
+    ║                     Starting Development Server              ║
+    ╠══════════════════════════════════════════════════════════════╣
+    ║  🏠 Host:     127.0.0.1                                       ║
+    ║  🔌 Port:     3000                                            ║
+    ║  🐛 Debug:    1                                               ║
+    ║  📊 Database: SQLite3 (Encrypted)                           ║
+    ║  🔐 Security: AES-256-CBC Encryption                        ║
+    ║  📚 Docs:     http://127.0.0.1:3000/docs                      ║
+    ║  🏥 Health:   http://127.0.0.1:3000/health                    ║
+    ╚══════════════════════════════════════════════════════════════╝
+    
+    🚀 Server starting...
+    
+ * Restarting with stat
+[2025-09-04 12:35:06,672] INFO in app: Database initialized successfully
+[2025-09-04 12:35:06,672] INFO in app: Database initialized successfully
+[2025-09-04 12:35:06,688] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:35:06,688] INFO in app: BMSIT Banking System started successfully
+ * Debugger is active!
+ * Debugger PIN: 607-952-619
+Database connection error: no such column: ss.is_active
+Start salary process error: no such column: ss.is_active
+127.0.0.1 - - [04/Sep/2025 12:35:18] "[35m[1mPOST /api/admin/salary/process HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:35:22] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:35:22] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:35:22] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:35:22] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:35:22] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:35:22] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:35:22] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:35:22] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+Database connection error: no such column: ss.is_active
+Start salary process error: no such column: ss.is_active
+127.0.0.1 - - [04/Sep/2025 12:35:25] "[35m[1mPOST /api/admin/salary/process HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:35:59] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:35:59] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:35:59] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:35:59] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:35:59] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:35:59] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:35:59] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:35:59] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+Database connection error: no such column: ss.is_active
+Start salary process error: no such column: ss.is_active
+127.0.0.1 - - [04/Sep/2025 12:36:04] "[35m[1mPOST /api/admin/salary/process HTTP/1.1[0m" 500 -
+Database connection error: no such column: ss.is_active
+Start salary process error: no such column: ss.is_active
+127.0.0.1 - - [04/Sep/2025 12:36:16] "[35m[1mPOST /api/admin/salary/process HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:36:43] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:36:43] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:36:43] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:36:43] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:36:43] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:36:43] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:36:43] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:36:43] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+Database connection error: no such column: ss.is_active
+Start salary process error: no such column: ss.is_active
+127.0.0.1 - - [04/Sep/2025 12:36:47] "[35m[1mPOST /api/admin/salary/process HTTP/1.1[0m" 500 -
+Database connection error: no such column: ss.is_active
+Start salary process error: no such column: ss.is_active
+127.0.0.1 - - [04/Sep/2025 12:37:08] "[35m[1mPOST /api/admin/salary/process HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:37:10] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:37:10] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:37:10] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:37:10] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:37:10] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:37:10] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:37:10] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:37:11] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:37:11] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:37:11] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:37:11] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:37:11] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:37:11] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:37:11] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:38:56] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:38:56] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:38:56] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:38:56] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:38:56] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:38:56] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:38:56] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+Database connection error: no such column: ss.is_active
+Start salary process error: no such column: ss.is_active
+127.0.0.1 - - [04/Sep/2025 12:39:02] "[35m[1mPOST /api/admin/salary/process HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:39:08] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:39:08] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:39:51] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:39:51] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:39:51] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:39:52] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:39:56] "GET /admin/banking/pending HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:39:56] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:39:56] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:39:56] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:39:56] "POST /api/auth/validate HTTP/1.1" 200 -
+Database connection error: no such column: bd.is_active
+Get pending banking error: no such column: bd.is_active
+127.0.0.1 - - [04/Sep/2025 12:39:56] "[35m[1mGET /api/admin/banking/pending HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:39:59] "GET /admin/banking/pending HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:39:59] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:39:59] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:39:59] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:39:59] "POST /api/auth/validate HTTP/1.1" 200 -
+Database connection error: no such column: bd.is_active
+Get pending banking error: no such column: bd.is_active
+127.0.0.1 - - [04/Sep/2025 12:39:59] "[35m[1mGET /api/admin/banking/pending HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:40:04] "GET /admin/reports HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:40:04] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:40:04] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:40:04] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:40:04] "POST /api/auth/validate HTTP/1.1" 200 -
+Database connection error: no such column: new_value
+Get recent reports error: no such column: new_value
+127.0.0.1 - - [04/Sep/2025 12:40:04] "[35m[1mGET /api/admin/reports/recent HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:40:05] "[35m[1mPOST /api/admin/reports/teachers_list HTTP/1.1[0m" 500 -
+ * Detected change in '/Users/aryanraj/Documents/navtest/modules/admin/routes.py', reloading
+
+    ╔══════════════════════════════════════════════════════════════╗
+    ║                BMSIT Teacher Salary Banking System            ║
+    ║                     Starting Development Server              ║
+    ╠══════════════════════════════════════════════════════════════╣
+    ║  🏠 Host:     127.0.0.1                                       ║
+    ║  🔌 Port:     3000                                            ║
+    ║  🐛 Debug:    1                                               ║
+    ║  📊 Database: SQLite3 (Encrypted)                           ║
+    ║  🔐 Security: AES-256-CBC Encryption                        ║
+    ║  📚 Docs:     http://127.0.0.1:3000/docs                      ║
+    ║  🏥 Health:   http://127.0.0.1:3000/health                    ║
+    ╚══════════════════════════════════════════════════════════════╝
+    
+    🚀 Server starting...
+    
+ * Restarting with stat
+[2025-09-04 12:40:07,655] INFO in app: Database initialized successfully
+[2025-09-04 12:40:07,655] INFO in app: Database initialized successfully
+[2025-09-04 12:40:07,671] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:40:07,671] INFO in app: BMSIT Banking System started successfully
+ * Debugger is active!
+ * Debugger PIN: 607-952-619
+ * Detected change in '/Users/aryanraj/Documents/navtest/utils/reports.py', reloading
+
+    ╔══════════════════════════════════════════════════════════════╗
+    ║                BMSIT Teacher Salary Banking System            ║
+    ║                     Starting Development Server              ║
+    ╠══════════════════════════════════════════════════════════════╣
+    ║  🏠 Host:     127.0.0.1                                       ║
+    ║  🔌 Port:     3000                                            ║
+    ║  🐛 Debug:    1                                               ║
+    ║  📊 Database: SQLite3 (Encrypted)                           ║
+    ║  🔐 Security: AES-256-CBC Encryption                        ║
+    ║  📚 Docs:     http://127.0.0.1:3000/docs                      ║
+    ║  🏥 Health:   http://127.0.0.1:3000/health                    ║
+    ╚══════════════════════════════════════════════════════════════╝
+    
+    🚀 Server starting...
+    
+ * Restarting with stat
+[2025-09-04 12:40:31,293] INFO in app: Database initialized successfully
+[2025-09-04 12:40:31,293] INFO in app: Database initialized successfully
+[2025-09-04 12:40:31,329] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:40:31,329] INFO in app: BMSIT Banking System started successfully
+ * Debugger is active!
+ * Debugger PIN: 607-952-619
+127.0.0.1 - - [04/Sep/2025 12:40:37] "GET /admin/reports HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:40:37] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:40:37] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:40:37] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:40:37] "POST /api/auth/validate HTTP/1.1" 200 -
+Database connection error: no such column: new_value
+Get recent reports error: no such column: new_value
+127.0.0.1 - - [04/Sep/2025 12:40:37] "[35m[1mGET /api/admin/reports/recent HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:40:39] "[35m[1mPOST /api/admin/reports/teachers_list HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:40:42] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:40:42] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:40:42] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:40:42] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:40:42] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:40:44] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:40:44] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:40:44] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:40:44] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:40:46] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:40:46] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:40:46] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:40:46] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:40:46] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:40:46] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:40:46] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0043: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0028: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0047: No verified banking details found
+Salary processing failed for BMSIT_2025_0027: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0017: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0019: No verified banking details found
+Salary processing failed for BMSIT_2025_0008: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0050: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0044: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0012: Salary processing failed
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0029: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0024: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0049: Salary processing failed
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0023: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0048: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0018: No verified banking details found
+Salary processing failed for BMSIT_2025_0010: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0026: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0031: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0045: Salary processing failed
+127.0.0.1 - - [04/Sep/2025 12:40:55] "POST /api/admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:40:55] "GET /api/admin/salary/process/proc_1756969851/status HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:40:55] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:38] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:38] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:38] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:38] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:38] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:38] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:39] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:39] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:39] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:39] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:39] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:39] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:39] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:39] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:48] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:49] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:41:49] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:41:49] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:41:49] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:49] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:49] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:49] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:51] "GET /admin/banking/pending HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:51] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:41:51] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:41:51] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:41:51] "POST /api/auth/validate HTTP/1.1" 200 -
+Database connection error: no such column: bd.is_active
+Get pending banking error: no such column: bd.is_active
+127.0.0.1 - - [04/Sep/2025 12:41:51] "[35m[1mGET /api/admin/banking/pending HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:41:59] "GET /admin/reports HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:41:59] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:41:59] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:41:59] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:41:59] "POST /api/auth/validate HTTP/1.1" 200 -
+Database connection error: no such column: new_value
+Get recent reports error: no such column: new_value
+127.0.0.1 - - [04/Sep/2025 12:41:59] "[35m[1mGET /api/admin/reports/recent HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:42:01] "[35m[1mPOST /api/admin/reports/teachers_list HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:42:05] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:42:12] "GET /admin/banking/pending HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:42:12] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:42:12] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:42:12] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:42:12] "POST /api/auth/validate HTTP/1.1" 200 -
+Database connection error: no such column: bd.is_active
+Get pending banking error: no such column: bd.is_active
+127.0.0.1 - - [04/Sep/2025 12:42:12] "[35m[1mGET /api/admin/banking/pending HTTP/1.1[0m" 500 -
+127.0.0.1 - - [04/Sep/2025 12:42:17] "GET /admin/teachers/new HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:42:17] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:42:17] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:42:17] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:42:17] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:42:23] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:42:23] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:42:23] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:42:23] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:42:23] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:42:23] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:42:23] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:42:36] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:42:36] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:42:43] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:42:43] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:42:43] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:42:43] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:42:43] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:42:43] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:42:43] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:42:43] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+Salary processing failed for BMSIT_2025_0035: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0043: No verified banking details found
+Salary processing failed for BMSIT_2025_0022: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0040: Salary already processed for this month
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0028: No verified banking details found
+Salary processing failed for BMSIT_2025_0015: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0047: No verified banking details found
+Salary processing failed for BMSIT_2025_0027: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0017: No verified banking details found
+Salary processing failed for BMSIT_2025_0033: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0014: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0046: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0011: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0013: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0021: Salary already processed for this month
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0019: No verified banking details found
+Salary processing failed for BMSIT_2025_0008: No verified banking details found
+Salary processing failed for BMSIT_2025_0036: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0050: No verified banking details found
+Salary processing failed for BMSIT_2025_0039: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0025: Salary already processed for this month
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0044: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0030: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0029: No verified banking details found
+Salary processing failed for BMSIT_2025_0037: Salary already processed for this month
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0024: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0041: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0032: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0020: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0009: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0023: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0048: No verified banking details found
+Salary processing failed for BMSIT_2025_0042: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0018: No verified banking details found
+Salary processing failed for BMSIT_2025_0010: No verified banking details found
+Salary processing failed for BMSIT_2025_0034: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0038: Salary already processed for this month
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0026: No verified banking details found
+Salary processing failed for BMSIT_2025_0016: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0031: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+127.0.0.1 - - [04/Sep/2025 12:43:54] "POST /api/admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:43:54] "GET /api/admin/salary/process/proc_1756970033/status HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:43:54] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:44:09] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:44:09] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:44:09] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:44:09] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:44:09] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:44:09] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:44:09] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:44:09] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+ * Detected change in '/Users/aryanraj/Documents/navtest/modules/admin/routes.py', reloading
+
+    ╔══════════════════════════════════════════════════════════════╗
+    ║                BMSIT Teacher Salary Banking System            ║
+    ║                     Starting Development Server              ║
+    ╠══════════════════════════════════════════════════════════════╣
+    ║  🏠 Host:     127.0.0.1                                       ║
+    ║  🔌 Port:     3000                                            ║
+    ║  🐛 Debug:    1                                               ║
+    ║  📊 Database: SQLite3 (Encrypted)                           ║
+    ║  🔐 Security: AES-256-CBC Encryption                        ║
+    ║  📚 Docs:     http://127.0.0.1:3000/docs                      ║
+    ║  🏥 Health:   http://127.0.0.1:3000/health                    ║
+    ╚══════════════════════════════════════════════════════════════╝
+    
+    🚀 Server starting...
+    
+ * Restarting with stat
+[2025-09-04 12:45:54,988] INFO in app: Database initialized successfully
+[2025-09-04 12:45:54,988] INFO in app: Database initialized successfully
+[2025-09-04 12:45:55,006] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:45:55,006] INFO in app: BMSIT Banking System started successfully
+ * Debugger is active!
+ * Debugger PIN: 607-952-619
+127.0.0.1 - - [04/Sep/2025 12:46:13] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:13] "[33mGET /static/images/security-shield.svg HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 12:46:13] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:13] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:13] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:13] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:15] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:15] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:15] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:15] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:15] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:23] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:26] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:26] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:26] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:26] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:26] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:26] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:26] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:26] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:34] "GET /admin/teachers/new HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:35] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:35] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:35] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:35] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:47] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:47] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:47] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:47] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:47] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:47] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:47] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:47] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:50] "GET /admin/teachers/new HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:50] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:50] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:50] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:50] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:53] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:53] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:53] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:53] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:53] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:53] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:53] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:58] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:58] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:58] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:58] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:46:58] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:58] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:46:58] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+Salary processing failed for BMSIT_2025_0035: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0043: No verified banking details found
+Salary processing failed for BMSIT_2025_0022: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0040: Salary already processed for this month
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0028: No verified banking details found
+Salary processing failed for BMSIT_2025_0015: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0047: No verified banking details found
+Salary processing failed for BMSIT_2025_0027: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0017: No verified banking details found
+Salary processing failed for BMSIT_2025_0033: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0014: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0046: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0011: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0013: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0021: Salary already processed for this month
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0019: No verified banking details found
+Salary processing failed for BMSIT_2025_0008: No verified banking details found
+Salary processing failed for BMSIT_2025_0036: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0050: No verified banking details found
+Salary processing failed for BMSIT_2025_0039: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0025: Salary already processed for this month
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0044: No verified banking details found
+Salary processing failed for BMSIT_2025_0012: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0030: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0029: No verified banking details found
+Salary processing failed for BMSIT_2025_0037: Salary already processed for this month
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0024: No verified banking details found
+Salary processing failed for BMSIT_2025_0049: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0041: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0032: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0020: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0009: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0023: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0048: No verified banking details found
+Salary processing failed for BMSIT_2025_0042: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0018: No verified banking details found
+Salary processing failed for BMSIT_2025_0010: No verified banking details found
+Salary processing failed for BMSIT_2025_0034: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0038: Salary already processed for this month
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0026: No verified banking details found
+Salary processing failed for BMSIT_2025_0016: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0031: No verified banking details found
+Salary processing failed for BMSIT_2025_0045: Salary already processed for this month
+127.0.0.1 - - [04/Sep/2025 12:47:02] "POST /api/admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:47:02] "GET /api/admin/salary/process/proc_1756970222/status HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:47:02] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:47:10] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:47:10] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:47:10] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:47:10] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:47:10] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:47:10] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:47:10] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:47:19] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:47:19] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:47:19] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:47:19] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:47:19] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:47:19] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:47:19] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:47:19] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:47:23] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:47:23] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:47:23] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:47:23] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:47:23] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:47:23] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:47:23] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+ * Detected change in '/Users/aryanraj/Documents/navtest/modules/admin/routes.py', reloading
+
+    ╔══════════════════════════════════════════════════════════════╗
+    ║                BMSIT Teacher Salary Banking System            ║
+    ║                     Starting Development Server              ║
+    ╠══════════════════════════════════════════════════════════════╣
+    ║  🏠 Host:     127.0.0.1                                       ║
+    ║  🔌 Port:     3000                                            ║
+    ║  🐛 Debug:    1                                               ║
+    ║  📊 Database: SQLite3 (Encrypted)                           ║
+    ║  🔐 Security: AES-256-CBC Encryption                        ║
+    ║  📚 Docs:     http://127.0.0.1:3000/docs                      ║
+    ║  🏥 Health:   http://127.0.0.1:3000/health                    ║
+    ╚══════════════════════════════════════════════════════════════╝
+    
+    🚀 Server starting...
+    
+ * Restarting with stat
+[2025-09-04 12:48:34,855] INFO in app: Database initialized successfully
+[2025-09-04 12:48:34,855] INFO in app: Database initialized successfully
+[2025-09-04 12:48:34,871] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:48:34,871] INFO in app: BMSIT Banking System started successfully
+ * Debugger is active!
+ * Debugger PIN: 607-952-619
+127.0.0.1 - - [04/Sep/2025 12:49:05] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:49:06] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:49:06] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:49:06] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:49:06] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:49:06] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:49:06] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:50:17] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:50:17] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:50:17] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:50:17] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:50:17] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:50:17] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:50:17] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:50:49] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:50:49] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:50:49] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:50:49] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:50:49] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:50:49] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:50:49] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:51:12] "GET /admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:51:12] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:51:12] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:51:12] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 12:51:12] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:51:12] "GET /api/admin/salary/stats HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:51:12] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+Salary processing failed for BMSIT_2025_0035: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0043: No verified banking details found
+Salary processing failed for BMSIT_2025_0022: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0040: Salary already processed for this month
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0028: No verified banking details found
+Salary processing failed for BMSIT_2025_0015: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0047: No verified banking details found
+Salary processing failed for BMSIT_2025_0027: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0017: No verified banking details found
+Salary processing failed for BMSIT_2025_0033: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0014: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0046: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0011: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0013: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0021: Salary already processed for this month
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0019: No verified banking details found
+Salary processing failed for BMSIT_2025_0008: No verified banking details found
+Salary processing failed for BMSIT_2025_0036: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0050: No verified banking details found
+Salary processing failed for BMSIT_2025_0039: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0025: Salary already processed for this month
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0044: No verified banking details found
+Salary processing failed for BMSIT_2025_0012: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0030: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0029: No verified banking details found
+Salary processing failed for BMSIT_2025_0037: Salary already processed for this month
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0024: No verified banking details found
+Salary processing failed for BMSIT_2025_0049: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0041: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0032: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0020: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0009: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0023: No verified banking details found
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0048: No verified banking details found
+Salary processing failed for BMSIT_2025_0042: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0018: No verified banking details found
+Salary processing failed for BMSIT_2025_0010: No verified banking details found
+Salary processing failed for BMSIT_2025_0034: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0038: Salary already processed for this month
+Decryption failed: Invalid padding bytes.
+Failed to decrypt bank_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt branch: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_number: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt ifsc_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_type: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt account_holder_name: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt micr_code: Invalid padding bytes.
+Decryption failed: Invalid padding bytes.
+Failed to decrypt upi_id: Invalid padding bytes.
+Salary processing failed for BMSIT_2025_0026: No verified banking details found
+Salary processing failed for BMSIT_2025_0016: Salary already processed for this month
+Salary processing failed for BMSIT_2025_0031: No verified banking details found
+Salary processing failed for BMSIT_2025_0045: Salary already processed for this month
+127.0.0.1 - - [04/Sep/2025 12:51:15] "POST /api/admin/salary/process HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:51:15] "GET /api/admin/salary/process/proc_1756970474/status HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 12:51:15] "GET /api/admin/salary/processing-history HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:13:11] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:13:11] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:13:11] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:13:11] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:23:29] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:23:29] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:28:29] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:28:29] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:34:32] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:34:33] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:39:32] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:39:33] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:44:32] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:44:33] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:49:35] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:49:35] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:49:55] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:49:55] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 13:49:55] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 13:49:55] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 13:49:55] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:49:55] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:49:55] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:49:55] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:50:05] "[31m[1mGET /api/auth/login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [04/Sep/2025 13:52:01] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:52:01] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 13:52:01] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 13:52:01] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 13:52:01] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:52:01] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:52:01] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:52:01] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:53:11] "GET /admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:53:11] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 13:53:11] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 13:53:11] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 13:53:11] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:53:11] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:53:11] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:53:11] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:58:12] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 13:58:12] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 14:03:12] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 14:03:12] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 14:16:48] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 14:16:48] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 14:21:48] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 14:21:48] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 14:26:48] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 14:26:48] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 14:44:40] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 14:44:40] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 15:13:41] "GET /api/admin/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 15:13:41] "GET /api/admin/health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 15:14:18] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 15:14:18] "[33mGET /static/images/security-shield.svg HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 15:14:18] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 15:14:18] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 15:14:18] "GET /static/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 15:14:18] "POST /api/auth/validate HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 15:14:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Sep/2025 15:14:49] "[33mGET /static/images/security-shield.svg HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Sep/2025 15:14:49] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 15:14:49] "[36mGET /static/images/logo.svg HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 15:14:49] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+127.0.0.1 - - [04/Sep/2025 15:14:49] "POST /api/auth/validate HTTP/1.1" 200 -
+
+    ╔══════════════════════════════════════════════════════════════╗
+    ║                BMSIT Teacher Salary Banking System            ║
+    ║                     Starting Development Server              ║
+    ╠══════════════════════════════════════════════════════════════╣
+    ║  🏠 Host:     127.0.0.1                                       ║
+    ║  🔌 Port:     3000                                            ║
+    ║  🐛 Debug:    1                                               ║
+    ║  📊 Database: SQLite3 (Encrypted)                           ║
+    ║  🔐 Security: AES-256-CBC Encryption                        ║
+    ║  📚 Docs:     http://127.0.0.1:3000/docs                      ║
+    ║  🏥 Health:   http://127.0.0.1:3000/health                    ║
+    ╚══════════════════════════════════════════════════════════════╝
+    
+    🚀 Server starting...
+    

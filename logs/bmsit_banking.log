@@ -1,0 +1,369 @@
+[2025-09-03 21:51:02,984] INFO in app: Database initialized successfully
+[2025-09-03 21:51:02,995] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 21:51:03,192] INFO in app: Database initialized successfully
+[2025-09-03 21:51:03,203] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 21:59:53,886] INFO in app: Database initialized successfully
+[2025-09-03 21:59:53,898] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:00:08,665] INFO in app: Database initialized successfully
+[2025-09-03 22:00:08,676] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:00:08,845] INFO in app: Database initialized successfully
+[2025-09-03 22:00:08,855] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:05:28,769] INFO in app: Database initialized successfully
+[2025-09-03 22:05:28,786] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:06:08,503] INFO in app: Database initialized successfully
+[2025-09-03 22:06:08,515] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:06:08,698] INFO in app: Database initialized successfully
+[2025-09-03 22:06:08,710] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:06:13,099] INFO in app: Database initialized successfully
+[2025-09-03 22:06:13,112] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:10:27,159] ERROR in app: Unhandled exception: 'current_user' is undefined
+[2025-09-03 22:10:27,160] ERROR in app: Unhandled exception: 'current_user' is undefined
+[2025-09-03 22:10:32,052] ERROR in app: Unhandled exception: 'current_user' is undefined
+[2025-09-03 22:10:47,253] INFO in app: Database initialized successfully
+[2025-09-03 22:10:47,266] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:10:47,442] INFO in app: Database initialized successfully
+[2025-09-03 22:10:47,454] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:10:49,869] ERROR in app: Unhandled exception: 'current_user' is undefined
+[2025-09-03 22:10:50,704] ERROR in app: Unhandled exception: 'current_user' is undefined
+[2025-09-03 22:10:50,916] ERROR in app: Unhandled exception: 'current_user' is undefined
+[2025-09-03 22:10:51,100] ERROR in app: Unhandled exception: 'current_user' is undefined
+[2025-09-03 22:10:51,302] ERROR in app: Unhandled exception: 'current_user' is undefined
+[2025-09-03 22:10:51,496] ERROR in app: Unhandled exception: 'current_user' is undefined
+[2025-09-03 22:12:06,872] INFO in app: Database initialized successfully
+[2025-09-03 22:12:06,885] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:12:07,111] INFO in app: Database initialized successfully
+[2025-09-03 22:12:07,122] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:12:34,045] ERROR in app: Unhandled exception: 'current_user' is undefined
+[2025-09-03 22:12:36,008] ERROR in app: Unhandled exception: 'current_user' is undefined
+[2025-09-03 22:14:23,710] INFO in app: Database initialized successfully
+[2025-09-03 22:14:23,722] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:14:23,898] INFO in app: Database initialized successfully
+[2025-09-03 22:14:23,913] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:15:13,197] INFO in app: Database initialized successfully
+[2025-09-03 22:15:13,209] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:15:13,384] INFO in app: Database initialized successfully
+[2025-09-03 22:15:13,396] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:15:16,678] INFO in app: Database initialized successfully
+[2025-09-03 22:15:16,690] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:21:13,804] INFO in app: Database initialized successfully
+[2025-09-03 22:21:13,817] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:21:14,021] INFO in app: Database initialized successfully
+[2025-09-03 22:21:14,034] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:23:50,220] INFO in app: Database initialized successfully
+[2025-09-03 22:23:50,233] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:23:50,410] INFO in app: Database initialized successfully
+[2025-09-03 22:23:50,422] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:25:06,532] INFO in app: Database initialized successfully
+[2025-09-03 22:25:34,341] INFO in app: Database initialized successfully
+[2025-09-03 22:25:34,353] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:25:34,526] INFO in app: Database initialized successfully
+[2025-09-03 22:25:34,538] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:26:58,804] INFO in app: Database initialized successfully
+[2025-09-03 22:26:58,817] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:28:11,913] INFO in app: Database initialized successfully
+[2025-09-03 22:28:11,926] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:28:12,097] INFO in app: Database initialized successfully
+[2025-09-03 22:28:12,109] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:32:14,661] INFO in app: Database initialized successfully
+[2025-09-03 22:32:14,674] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:32:14,849] INFO in app: Database initialized successfully
+[2025-09-03 22:32:14,862] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:36:19,311] INFO in app: Database initialized successfully
+[2025-09-03 22:36:19,324] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:36:19,522] INFO in app: Database initialized successfully
+[2025-09-03 22:36:19,536] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:38:15,104] INFO in app: Database initialized successfully
+[2025-09-03 22:38:15,121] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:38:22,619] INFO in app: Database initialized successfully
+[2025-09-03 22:38:22,632] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:41:56,974] INFO in app: Database initialized successfully
+[2025-09-03 22:41:56,987] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:41:57,171] INFO in app: Database initialized successfully
+[2025-09-03 22:41:57,182] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:43:51,537] INFO in app: Database initialized successfully
+[2025-09-03 22:43:51,550] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:43:51,730] INFO in app: Database initialized successfully
+[2025-09-03 22:43:51,742] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:47:02,374] INFO in app: Database initialized successfully
+[2025-09-03 22:47:02,386] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:47:02,565] INFO in app: Database initialized successfully
+[2025-09-03 22:47:02,578] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:48:24,803] INFO in app: Database initialized successfully
+[2025-09-03 22:48:24,829] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:48:26,184] ERROR in app: Unhandled exception: admin/teachers_new.html
+[2025-09-03 22:48:26,981] ERROR in app: Unhandled exception: admin/teachers_new.html
+[2025-09-03 22:49:45,733] ERROR in app: Unhandled exception: admin/teachers.html
+[2025-09-03 22:50:08,172] INFO in app: Database initialized successfully
+[2025-09-03 22:50:08,185] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:50:08,362] INFO in app: Database initialized successfully
+[2025-09-03 22:50:08,374] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:50:26,110] ERROR in app: Unhandled exception: admin/salary_process.html
+[2025-09-03 22:50:31,419] ERROR in app: Unhandled exception: admin/banking_pending.html
+[2025-09-03 22:50:34,938] ERROR in app: Unhandled exception: admin/reports.html
+[2025-09-03 22:56:15,890] INFO in app: Database initialized successfully
+[2025-09-03 22:56:15,904] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:56:16,086] INFO in app: Database initialized successfully
+[2025-09-03 22:56:16,099] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 22:56:58,428] ERROR in app: Unhandled exception: admin/reports.html
+[2025-09-03 23:03:44,888] INFO in app: Database initialized successfully
+[2025-09-03 23:03:44,904] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 23:13:34,240] INFO in app: Database initialized successfully
+[2025-09-03 23:13:34,257] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 23:15:06,481] INFO in app: Database initialized successfully
+[2025-09-03 23:15:06,517] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 23:15:54,324] INFO in app: Database initialized successfully
+[2025-09-03 23:15:54,356] INFO in app: BMSIT Banking System started successfully
+[2025-09-03 23:16:16,003] INFO in app: Database initialized successfully
+[2025-09-03 23:16:16,021] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 11:55:23,715] INFO in app: Database initialized successfully
+[2025-09-04 11:55:23,732] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 11:55:23,980] INFO in app: Database initialized successfully
+[2025-09-04 11:55:23,995] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 11:59:29,982] INFO in app: Database initialized successfully
+[2025-09-04 11:59:29,997] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:00:13,624] INFO in app: Database initialized successfully
+[2025-09-04 12:00:13,640] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:03:05,743] INFO in app: Database initialized successfully
+[2025-09-04 12:03:05,758] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:04:06,450] INFO in app: Database initialized successfully
+[2025-09-04 12:04:06,467] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:04:06,659] INFO in app: Database initialized successfully
+[2025-09-04 12:04:06,674] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:04:27,401] INFO in app: Database initialized successfully
+[2025-09-04 12:04:27,416] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:27:58,107] INFO in app: Database initialized successfully
+[2025-09-04 12:27:58,123] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:29:02,953] INFO in app: Database initialized successfully
+[2025-09-04 12:29:02,968] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:29:20,484] INFO in app: Database initialized successfully
+[2025-09-04 12:29:20,501] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:30:20,347] INFO in app: Database initialized successfully
+[2025-09-04 12:30:20,364] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:31:54,509] INFO in app: Database initialized successfully
+[2025-09-04 12:31:54,536] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:34:03,945] INFO in app: Database initialized successfully
+[2025-09-04 12:34:03,960] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:35:04,145] INFO in app: Database initialized successfully
+[2025-09-04 12:35:04,165] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:35:06,672] INFO in app: Database initialized successfully
+[2025-09-04 12:35:06,688] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:40:07,655] INFO in app: Database initialized successfully
+[2025-09-04 12:40:07,671] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:40:31,293] INFO in app: Database initialized successfully
+[2025-09-04 12:40:31,329] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:45:54,988] INFO in app: Database initialized successfully
+[2025-09-04 12:45:55,006] INFO in app: BMSIT Banking System started successfully
+[2025-09-04 12:48:34,855] INFO in app: Database initialized successfully
+[2025-09-04 12:48:34,871] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 15:08:52,477] INFO in app: Database initialized successfully
+[2025-09-06 15:08:52,499] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 15:08:52,722] INFO in app: Database initialized successfully
+[2025-09-06 15:08:52,738] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 15:39:01,370] INFO in app: Database initialized successfully
+[2025-09-06 15:39:01,386] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 15:41:35,255] INFO in app: Database initialized successfully
+[2025-09-06 15:41:35,270] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 15:42:05,825] INFO in app: Database initialized successfully
+[2025-09-06 15:42:05,841] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 15:42:11,124] INFO in app: Database initialized successfully
+[2025-09-06 15:42:11,139] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 15:42:31,604] INFO in app: Database initialized successfully
+[2025-09-06 15:42:31,620] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 15:42:32,859] INFO in app: Database initialized successfully
+[2025-09-06 15:42:32,873] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 15:43:04,448] INFO in app: Database initialized successfully
+[2025-09-06 15:43:04,464] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 15:43:05,707] INFO in app: Database initialized successfully
+[2025-09-06 15:43:05,722] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 15:45:15,244] INFO in app: Database initialized successfully
+[2025-09-06 15:45:15,260] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 15:45:16,505] INFO in app: Database initialized successfully
+[2025-09-06 15:45:16,519] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 16:07:26,935] INFO in app: Database initialized successfully
+[2025-09-06 16:07:26,954] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 16:07:27,156] INFO in app: Database initialized successfully
+[2025-09-06 16:07:27,172] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 16:23:14,097] ERROR in app: Unhandled exception: 415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'.
+[2025-09-06 16:23:58,560] INFO in app: Database initialized successfully
+[2025-09-06 16:23:58,577] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 16:27:16,702] INFO in app: Database initialized successfully
+[2025-09-06 16:27:16,718] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 16:28:09,561] INFO in app: Database initialized successfully
+[2025-09-06 16:28:09,579] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 16:33:35,066] INFO in app: Database initialized successfully
+[2025-09-06 16:33:35,098] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 16:34:02,719] INFO in app: Database initialized successfully
+[2025-09-06 16:34:02,735] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 16:35:57,227] INFO in app: Database initialized successfully
+[2025-09-06 16:35:57,244] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 16:36:06,646] INFO in app: Database initialized successfully
+[2025-09-06 16:36:06,668] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 16:40:08,137] INFO in app: Database initialized successfully
+[2025-09-06 16:40:08,156] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 18:53:35,423] INFO in app: Database initialized successfully
+[2025-09-06 18:53:35,449] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 18:54:34,395] INFO in app: Database initialized successfully
+[2025-09-06 18:54:34,412] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 19:07:38,253] INFO in app: Database initialized successfully
+[2025-09-06 19:07:38,275] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 19:11:38,963] INFO in app: Database initialized successfully
+[2025-09-06 19:11:38,984] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 19:11:45,292] INFO in app: Database initialized successfully
+[2025-09-06 19:11:45,307] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 19:14:08,014] INFO in app: Database initialized successfully
+[2025-09-06 19:14:08,030] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 19:14:23,133] INFO in app: Database initialized successfully
+[2025-09-06 19:14:23,150] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 19:38:22,334] INFO in app: Database initialized successfully
+[2025-09-06 19:38:22,362] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 19:38:51,731] INFO in app: Database initialized successfully
+[2025-09-06 19:38:51,746] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 19:59:45,588] INFO in app: Database initialized successfully
+[2025-09-06 19:59:45,605] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 19:59:59,059] INFO in app: Database initialized successfully
+[2025-09-06 19:59:59,075] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 20:00:10,461] INFO in app: Database initialized successfully
+[2025-09-06 20:00:10,476] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 20:17:51,490] INFO in app: Database initialized successfully
+[2025-09-06 20:17:51,509] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 20:19:53,698] ERROR in app: Unhandled exception: teacher/banking.html
+[2025-09-06 20:21:48,030] ERROR in app: Unhandled exception: teacher/documents.html
+[2025-09-06 20:36:55,324] INFO in app: Database initialized successfully
+[2025-09-06 20:36:55,344] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 20:37:50,139] INFO in app: Database initialized successfully
+[2025-09-06 20:37:50,157] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 20:43:31,813] INFO in app: Database initialized successfully
+[2025-09-06 20:43:31,829] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 20:48:28,047] INFO in app: Database initialized successfully
+[2025-09-06 20:48:28,067] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 20:48:35,522] INFO in app: Database initialized successfully
+[2025-09-06 20:48:35,539] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 20:48:43,947] INFO in app: Database initialized successfully
+[2025-09-06 20:48:43,969] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 20:48:52,381] INFO in app: Database initialized successfully
+[2025-09-06 20:48:52,404] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 20:49:41,624] INFO in app: Database initialized successfully
+[2025-09-06 20:49:41,640] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 20:54:38,121] INFO in app: Database initialized successfully
+[2025-09-06 20:54:38,139] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 20:54:51,593] INFO in app: Database initialized successfully
+[2025-09-06 20:54:51,609] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 20:56:30,830] INFO in app: Database initialized successfully
+[2025-09-06 20:56:30,900] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 20:57:16,621] INFO in app: Database initialized successfully
+[2025-09-06 20:57:16,649] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 20:59:54,277] INFO in app: Database initialized successfully
+[2025-09-06 20:59:54,294] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 21:04:56,333] INFO in app: Database initialized successfully
+[2025-09-06 21:04:56,352] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 21:05:41,037] INFO in app: Database initialized successfully
+[2025-09-06 21:05:41,061] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 21:05:56,634] INFO in app: Database initialized successfully
+[2025-09-06 21:05:56,652] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 21:06:07,037] INFO in app: Database initialized successfully
+[2025-09-06 21:06:07,054] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 21:06:16,459] INFO in app: Database initialized successfully
+[2025-09-06 21:06:16,476] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 21:06:25,868] INFO in app: Database initialized successfully
+[2025-09-06 21:06:25,888] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 21:22:49,477] INFO in app: Database initialized successfully
+[2025-09-06 21:22:49,495] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 21:22:49,678] INFO in app: Database initialized successfully
+[2025-09-06 21:22:49,695] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 21:23:53,779] INFO in app: Database initialized successfully
+[2025-09-06 21:23:53,797] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 21:24:25,162] INFO in app: Database initialized successfully
+[2025-09-06 21:24:25,179] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 21:24:25,356] INFO in app: Database initialized successfully
+[2025-09-06 21:24:25,373] INFO in app: BMSIT Banking System started successfully
+[2025-09-06 21:24:51,941] INFO in app: Database initialized successfully
+[2025-09-06 21:24:51,959] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 00:07:29,027] ERROR in app: Unhandled exception: index.html
+[2025-09-07 00:21:15,807] INFO in app: Database initialized successfully
+[2025-09-07 00:21:15,825] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 00:21:16,012] INFO in app: Database initialized successfully
+[2025-09-07 00:21:16,029] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 01:00:05,190] INFO in app: Database initialized successfully
+[2025-09-07 01:00:05,225] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 01:34:59,543] INFO in app: Database initialized successfully
+[2025-09-07 01:34:59,564] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 01:38:09,714] INFO in app: Database initialized successfully
+[2025-09-07 01:38:09,750] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 01:38:18,394] INFO in app: Database initialized successfully
+[2025-09-07 01:38:18,413] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 01:42:38,064] INFO in app: Database initialized successfully
+[2025-09-07 01:42:38,086] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 01:42:50,655] INFO in app: Database initialized successfully
+[2025-09-07 01:42:50,674] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 01:46:32,979] INFO in app: Database initialized successfully
+[2025-09-07 01:46:33,001] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:02:55,633] INFO in app: Database initialized successfully
+[2025-09-07 02:02:55,652] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:02:55,871] INFO in app: Database initialized successfully
+[2025-09-07 02:02:55,889] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:11:26,279] INFO in app: Database initialized successfully
+[2025-09-07 02:11:26,304] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:11:47,161] INFO in app: Database initialized successfully
+[2025-09-07 02:11:47,179] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:12:35,051] INFO in app: Database initialized successfully
+[2025-09-07 02:12:35,072] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:13:03,710] INFO in app: Database initialized successfully
+[2025-09-07 02:13:03,730] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:17:49,239] INFO in app: Database initialized successfully
+[2025-09-07 02:17:49,256] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:19:23,963] INFO in app: Database initialized successfully
+[2025-09-07 02:19:23,985] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:19:44,546] INFO in app: Database initialized successfully
+[2025-09-07 02:19:44,565] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:19:55,037] INFO in app: Database initialized successfully
+[2025-09-07 02:19:55,071] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:20:59,080] INFO in app: Database initialized successfully
+[2025-09-07 02:20:59,103] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:22:20,822] INFO in app: Database initialized successfully
+[2025-09-07 02:22:20,840] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:22:21,058] INFO in app: Database initialized successfully
+[2025-09-07 02:22:21,076] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:23:03,856] INFO in app: Database initialized successfully
+[2025-09-07 02:23:03,878] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:23:46,642] INFO in app: Database initialized successfully
+[2025-09-07 02:23:46,661] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:24:29,139] INFO in app: Database initialized successfully
+[2025-09-07 02:24:29,156] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:24:29,342] INFO in app: Database initialized successfully
+[2025-09-07 02:24:29,359] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:25:54,487] INFO in app: Database initialized successfully
+[2025-09-07 02:25:54,508] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:26:07,032] INFO in app: Database initialized successfully
+[2025-09-07 02:26:07,051] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:26:19,548] INFO in app: Database initialized successfully
+[2025-09-07 02:26:19,575] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:26:29,050] INFO in app: Database initialized successfully
+[2025-09-07 02:26:29,070] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:27:07,835] INFO in app: Database initialized successfully
+[2025-09-07 02:27:07,855] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:30:10,086] INFO in app: Database initialized successfully
+[2025-09-07 02:30:10,104] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:31:02,002] INFO in app: Database initialized successfully
+[2025-09-07 02:31:02,022] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:33:01,529] INFO in app: Database initialized successfully
+[2025-09-07 02:33:01,547] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:33:41,271] INFO in app: Database initialized successfully
+[2025-09-07 02:33:41,290] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:34:12,967] INFO in app: Database initialized successfully
+[2025-09-07 02:34:12,985] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:35:01,114] INFO in app: Database initialized successfully
+[2025-09-07 02:35:01,138] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:35:23,725] INFO in app: Database initialized successfully
+[2025-09-07 02:35:23,742] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:37:34,748] INFO in app: Database initialized successfully
+[2025-09-07 02:37:34,777] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:37:58,367] INFO in app: Database initialized successfully
+[2025-09-07 02:37:58,391] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:42:12,696] INFO in app: Database initialized successfully
+[2025-09-07 02:42:12,714] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:42:12,920] INFO in app: Database initialized successfully
+[2025-09-07 02:42:12,937] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:45:01,995] INFO in app: Database initialized successfully
+[2025-09-07 02:45:02,014] INFO in app: BMSIT Banking System started successfully
+[2025-09-07 02:47:44,249] INFO in app: Database initialized successfully
+[2025-09-07 02:47:44,269] INFO in app: BMSIT Banking System started successfully
